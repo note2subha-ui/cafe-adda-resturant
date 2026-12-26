@@ -1,1 +1,136 @@
- 
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#42101d">
+  <meta name="description" content="Explore the menu at Cafe Adda Pandua. Browse food and beverages, then send your order enquiry directly on WhatsApp.">
+  <title>Cafe Adda Pandua | Eat · Relax · Repeat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement"><span class="spark">✦</span><span data-i18n="announce">Good food. Good mood. Your Cafe Adda moment starts here.</span><span class="spark">✦</span></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Cafe Adda home">
+      <span class="brand-mark">☕</span>
+      <span class="brand-copy"><strong>CAFE ADDA</strong><small>Eat · Relax · Repeat</small></span>
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="#home" data-i18n="navHome">Home</a>
+      <a href="#menu" data-i18n="navMenu">Menu</a>
+      <a href="#about" data-i18n="navAbout">Our Story</a>
+      <a href="#gallery" data-i18n="navGallery">Gallery</a>
+      <a href="#social" data-i18n="navSocial">Instagram</a>
+      <a href="#visit" data-i18n="navVisit">Find Us</a>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Select language">
+        <button class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+        <button class="lang-btn" data-lang="bn" aria-pressed="false">বাংলা</button>
+      </div>
+      <button class="cart-trigger" id="cartTrigger" aria-label="Open order summary"><span>🛍</span><span class="cart-label" data-i18n="myOrder">My Order</span><b id="cartCount">0</b></button>
+      <button class="mobile-menu" id="mobileMenu" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-noise"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><span></span><span data-i18n="heroEyebrow">A LITTLE PLACE FOR BIG CRAVINGS</span></div>
+        <h1 data-i18n="heroTitle">Good food.<br><em>Great adda.</em></h1>
+        <p data-i18n="heroText">From comforting meals to your favourite café treats, make every visit a delicious little break.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#menu"><span data-i18n="exploreMenu">Explore the Menu</span><span>↗</span></a>
+          <a class="btn btn-ghost" href="https://wa.me/919091029573" target="_blank" rel="noopener"><span data-i18n="whatsappUs">WhatsApp Us</span><span>↗</span></a>
+        </div>
+        <div class="hero-meta"><span>📍 <span data-i18n="locationShort">Pandua, Hooghly</span></span><i></i><span data-i18n="freshlyMade">Made for good moments</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Cafe Adda food and drink highlights">
+        <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
+        <div class="hero-food-card main-food"><div class="food-emoji">🍕</div><span data-i18n="foodHighlight1">Pizza nights</span></div>
+        <div class="hero-food-card small-food food-left"><div class="food-emoji">🥤</div><span data-i18n="foodHighlight2">Cool sips</span></div>
+        <div class="hero-food-card small-food food-right"><div class="food-emoji">🥟</div><span data-i18n="foodHighlight3">Momo love</span></div>
+        <div class="floating-stamp"><span>GOOD FOOD</span><b>♥</b><span>GOOD MOOD</span></div>
+        <div class="hero-scribble">Eat well<br>feel good.</div>
+      </div>
+      <div class="hero-bottom"><span>01 / CAFE ADDA, PANDUA</span><span data-i18n="scrollExplore">SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="quick-strip" aria-label="Cafe highlights">
+      <div><span class="strip-icon">🍽</span><span data-i18n="strip1">Something for every craving</span></div>
+      <div><span class="strip-icon">☕</span><span data-i18n="strip2">Coffee, coolers & more</span></div>
+      <div><span class="strip-icon">💬</span><span data-i18n="strip3">Easy WhatsApp enquiries</span></div>
+    </section>
+
+    <section class="section menu-section" id="menu">
+      <div class="section-heading">
+        <div><div class="eyebrow dark"><span></span><span data-i18n="menuEyebrow">FRESH FROM OUR MENU</span></div><h2 data-i18n="menuTitle">Find your <em>favourite.</em></h2><p data-i18n="menuSubtitle">A little something for every mood. Browse, add to your order and send it to us on WhatsApp.</p></div>
+        <div class="menu-note"><span>✦</span><span data-i18n="menuNote">Menu and prices are shown as shared by Cafe Adda.</span></div>
+      </div>
+      <div class="menu-tools"><label class="search-box"><span>⌕</span><input type="search" id="menuSearch" placeholder="Search dishes or drinks…" data-i18n-placeholder="searchPlaceholder"><kbd>⌘ K</kbd></label><div class="filter-scroll" id="categoryFilters" aria-label="Menu categories"></div></div>
+      <div class="menu-grid" id="menuGrid"></div>
+      <div class="menu-footer"><span data-i18n="menuFooter">Prices in Indian rupees (₹). Please confirm availability while placing your enquiry.</span></div>
+    </section>
+
+    <section class="promo-band" id="about">
+      <div class="promo-art"><div class="promo-ring"></div><div class="promo-cup">☕</div><span class="promo-star star-a">✦</span><span class="promo-star star-b">✳</span><span class="promo-caption">A GOOD DAY<br>STARTS HERE</span></div>
+      <div class="promo-copy"><div class="eyebrow"><span></span><span data-i18n="aboutEyebrow">MORE THAN A MEAL</span></div><h2 data-i18n="aboutTitle">Come for the food.<br><em>Stay for the adda.</em></h2><p data-i18n="aboutText">Cafe Adda is your neighbourhood stop for comforting food, refreshing drinks and relaxed catch-ups. Drop by with friends, bring your family or make time for a little treat.</p><a href="#visit" class="btn btn-light"><span data-i18n="planVisit">Plan Your Visit</span><span>↗</span></a></div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <div class="section-heading centered"><div class="eyebrow dark"><span></span><span data-i18n="galleryEyebrow">A TASTE OF ADDA</span></div><h2 data-i18n="galleryTitle">Good things look <em>delicious.</em></h2><p data-i18n="gallerySubtitle">A glimpse of the flavours and moments waiting at Cafe Adda.</p></div>
+      <div class="gallery-grid">
+        <div class="gallery-tile tile-large"><div class="gallery-emoji">🍗</div><span data-i18n="galleryChicken">Crispy, spicy, satisfying</span></div>
+        <div class="gallery-tile tile-tall"><div class="gallery-emoji">🍹</div><span data-i18n="galleryDrinks">Sip something refreshing</span></div>
+        <div class="gallery-tile"><div class="gallery-emoji">🍜</div><span data-i18n="galleryNoodles">Noodle cravings, sorted</span></div>
+        <div class="gallery-tile"><div class="gallery-emoji">🍨</div><span data-i18n="galleryDessert">Save room for dessert</span></div>
+      </div>
+      <p class="asset-note" data-i18n="assetNote">Demo preview artwork is illustrative. Replace these tiles with Cafe Adda's approved food and restaurant photographs before public launch.</p>
+    </section>
+
+    <section class="section social-section" id="social">
+      <div class="section-heading centered">
+        <div class="eyebrow dark"><span></span><span data-i18n="socialEyebrow">FOLLOW THE CAFE ADDA MOMENTS</span></div>
+        <h2 data-i18n="socialTitle">A little more <em>adda.</em></h2>
+        <p data-i18n="socialSubtitle">Catch a glimpse of Cafe Adda through its official Instagram updates and community moments.</p>
+      </div>
+      <div class="social-layout">
+        <article class="official-reel-card">
+          <div class="social-card-heading"><span class="social-platform-icon">◎</span><div><strong data-i18n="officialReelTitle">From Cafe Adda's Instagram</strong><small>@cafeadda3 · Official reel</small></div><span class="official-tag" data-i18n="officialTag">OFFICIAL</span></div>
+          <div class="instagram-embed-wrap">
+            <iframe src="https://www.instagram.com/reel/DhXvEfBhHu_/embed" title="Cafe Adda official Instagram Christmas reel" loading="lazy" allowtransparency="true" allow="encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+          <a class="social-open-link" href="https://www.instagram.com/reel/DhXvEfBhHu_/" target="_blank" rel="noopener"><span data-i18n="watchOfficial">Watch on Instagram</span> ↗</a>
+        </article>
+        <div class="community-moments">
+          <div class="community-heading"><div class="eyebrow dark"><span></span><span data-i18n="communityEyebrow">SHARED CAFE MOMENTS</span></div><h3 data-i18n="communityTitle">Friends, food &amp; good times.</h3><p data-i18n="communityText">These public posts tag or mention Cafe Adda. Open the original posts on Instagram.</p></div>
+          <a class="moment-link" href="https://www.instagram.com/reel/C1wAK_gyE_U/" target="_blank" rel="noopener"><span class="moment-icon">▶</span><span><strong data-i18n="momentPromoTitle">Cafe Adda Pandua food feature</strong><small>@ig.dhruvv14 · Promotional reel</small></span><span class="moment-arrow">↗</span></a>
+          <a class="moment-link" href="https://www.instagram.com/p/Dg2lYIFk6sl/" target="_blank" rel="noopener"><span class="moment-icon">♡</span><span><strong data-i18n="momentFriendsTitle">Friends at Cafe Adda</strong><small>@ureditor_nobita · Community post</small></span><span class="moment-arrow">↗</span></a>
+          <a class="moment-link" href="https://www.instagram.com/p/Dg2j6AWE41I/" target="_blank" rel="noopener"><span class="moment-icon">✦</span><span><strong data-i18n="momentGatheringTitle">Friends gathering in Pandua</strong><small>@ureditor_nobita · Community post</small></span><span class="moment-arrow">↗</span></a>
+          <p class="social-credit-note" data-i18n="socialCreditNote">Community posts open on their original creators' Instagram pages. Reuse of third-party photos or videos requires the creator's permission.</p>
+          <a class="btn btn-outline social-profile-btn" href="https://www.instagram.com/cafeadda3?avpt=MTVjemh2M2QyZWp6OQ==" data-instagram-link target="_blank" rel="noopener"><span data-i18n="followInstagram">Follow Cafe Adda on Instagram</span><span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit-section" id="visit">
+      <div class="visit-copy"><div class="eyebrow"><span></span><span data-i18n="visitEyebrow">YOUR TABLE IS WAITING</span></div><h2 data-i18n="visitTitle">Meet us at <em>Cafe Adda.</em></h2><p data-i18n="visitText">Planning a visit or checking something on the menu? Call or message us and our team will help you.</p><div class="visit-details"><div><span class="detail-icon">📍</span><div><small data-i18n="addressLabel">FIND US</small><strong data-i18n="addressValue">Cafe Adda, Pandua, Hooghly, West Bengal – 712149</strong></div></div><div><span class="detail-icon">◷</span><div><small data-i18n="hoursLabel">OPENING HOURS</small><strong data-i18n="hoursValue">10 AM – 10 PM</strong></div></div><div><span class="detail-icon">☎</span><div><small data-i18n="callLabel">CALL / WHATSAPP</small><strong>+91 90910 29573</strong></div></div></div><div class="visit-actions"><a class="btn btn-primary" href="https://maps.app.goo.gl/FgmBpxVdnWv5SjCF8?g_st=ac" data-maps-link target="_blank" rel="noopener"><span data-i18n="getDirections">Find us on Maps</span><span>↗</span></a><a class="btn btn-outline" href="tel:+919091029573"><span data-i18n="callNow">Call Now</span></a></div></div>
+      <div class="visit-card"><div class="visit-card-top"><span>CAFE ADDA</span><span>✦ PANDUA ✦</span></div><div class="visit-big">Good Food<br><em>Good Mood.</em></div><div class="visit-card-cup">☕</div><div class="visit-card-bottom"><span data-i18n="visitCardBottom">Eat · Relax · Repeat</span><b>♥</b></div></div>
+    </section>
+
+    <section class="last-call"><div class="last-call-inner"><span class="last-spark">✦</span><div><small data-i18n="lastEyebrow">CRAVING SOMETHING?</small><h2 data-i18n="lastTitle">Let's make it <em>a Cafe Adda day.</em></h2></div><a class="btn btn-primary" href="https://wa.me/919091029573" target="_blank" rel="noopener"><span data-i18n="chatToOrder">Chat to order</span><span>↗</span></a></div></section>
+  </main>
+
+  <footer class="footer"><div class="footer-brand"><a class="brand" href="#home"><span class="brand-mark">☕</span><span class="brand-copy"><strong>CAFE ADDA</strong><small>Eat · Relax · Repeat</small></span></a><p data-i18n="footerText">Good food brings people together. See you at Cafe Adda!</p></div><div class="footer-links"><a href="#menu" data-i18n="navMenu">Menu</a><a href="#about" data-i18n="navAbout">Our Story</a><a href="#gallery" data-i18n="navGallery">Gallery</a><a href="#visit" data-i18n="navVisit">Find Us</a></div><div class="footer-contact"><small data-i18n="sayHello">SAY HELLO</small><a href="tel:+919091029573">+91 90910 29573</a><a href="https://wa.me/919091029573" target="_blank" rel="noopener">WhatsApp ↗</a><a href="https://www.instagram.com/cafeadda3?avpt=MTVjemh2M2QyZWp6OQ==" data-instagram-link target="_blank" rel="noopener">Instagram ↗</a></div><div class="footer-bottom"><span>© <span id="year"></span> Cafe Adda Pandua. <span data-i18n="rights">All rights reserved.</span></span><span data-i18n="demoDisclaimer">Website concept demo · Not a live ordering service</span><a href="#home">Back to top ↑</a></div></footer>
+
+  <a class="floating-wa" href="https://wa.me/919091029573" target="_blank" rel="noopener" aria-label="Chat with Cafe Adda on WhatsApp">☏<span data-i18n="whatsappUs">WhatsApp Us</span></a>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="order-drawer" id="orderDrawer" aria-label="Order summary" aria-hidden="true"><div class="drawer-head"><div><small data-i18n="orderEyebrow">YOUR SELECTION</small><h3 data-i18n="myOrder">My Order</h3></div><button id="closeDrawer" aria-label="Close order summary">×</button></div><div class="drawer-items" id="drawerItems"><div class="empty-cart"><span>🛍</span><p data-i18n="emptyCart">Your order list is empty. Add a few favourites from the menu.</p></div></div><div class="drawer-bottom"><div class="total-row"><span data-i18n="estimatedTotal">Estimated total</span><strong id="cartTotal">₹0</strong></div><p data-i18n="orderDisclaimer">This is an enquiry request. The restaurant will confirm availability and the final amount.</p><button class="btn btn-primary full-btn" id="sendOrder"><span data-i18n="sendWhatsApp">Send order enquiry on WhatsApp</span><span>↗</span></button><button class="clear-cart" id="clearCart" data-i18n="clearOrder">Clear order</button></div></aside>
+  <script src="app.js"></script>
+</body>
+</html>
